@@ -230,6 +230,7 @@ Use for:
 
 - GPU instancing workflows
 - repeated meshes driven by `instanceMatrix`
+- reducing draw calls for large numbers of repeated objects
 
 This is an advanced workflow compared with ordinary first-scene material selection.
 
@@ -249,6 +250,7 @@ Use for:
 
 - batched rendering workflows
 - systems that drive per-draw transform and optional color data from batching textures
+- reducing draw calls in batching-oriented scene organization
 
 This is an advanced workflow compared with ordinary first-scene material selection.
 
@@ -336,6 +338,8 @@ material.dispose();
 ```
 
 Textures referenced by the material still need their own disposal lifecycle.
+
+For the full disposal checklist and performance-oriented reuse rules, read `performance-guide.md`.
 
 ## Three.js Migration Notes
 

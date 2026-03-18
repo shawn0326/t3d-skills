@@ -194,6 +194,18 @@ Useful helpers include:
 
 Reach for `GeometryUtils` when the user already has geometry data and needs derived normals, tangents, merging, or geometry-space transforms.
 
+### Performance Note About Merging
+
+`mergeGeometries(...)` is also one of the main static-scene draw-call optimizations.
+
+Use it when:
+
+- the meshes are static
+- the meshes can share one material
+- the user is hitting draw-call limits more than editability limits
+
+For the broader decision of merge vs instancing vs batching, read `performance-guide.md`.
+
 ## Three.js Migration Notes
 
 When porting from three.js:

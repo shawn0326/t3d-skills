@@ -181,4 +181,4 @@ t3d will not automatically dispose GPU resources just because JavaScript objects
 - Call `texture.dispose()`
 - Call `renderTarget.dispose()`
 
-For detailed geometry workflow, read `geometry-guide.md`. For detailed material workflow, read `material-guide.md`. For frame-order debugging, read `renderer-flow.md`.
+For detailed geometry workflow, read `geometry-guide.md`. For detailed material workflow, read `material-guide.md`. For disposal, draw-call, and clustered-lighting guidance, read `performance-guide.md`. For frame-order debugging, read `renderer-flow.md`.
