@@ -1,0 +1,19 @@
+{
+  "name": "t3d-skills",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "author": "uino",
+  "scripts": {
+    "clean:examples": "node scripts/clean-examples.mjs",
+    "clean:runtimes": "node scripts/clean-runtimes.mjs",
+    "sync:skills": "node scripts/sync-skills.mjs",
+    "sync:skills:all": "node scripts/sync-skills.mjs --target all",
+    "sync:skills:trae": "node scripts/sync-skills.mjs --target trae",
+    "test": "node -e \"console.log('No automated tests. Use prompt-driven checks under skill-tests/prompts/.')\""
+  },
+  "devDependencies": {
+    "t3d": "^0.5.2",
+    "t3d-effect-composer": "^0.4.1"
+  }
+}

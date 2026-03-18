@@ -1,0 +1,4 @@
+node_modules
+.agents/
+.trae/
+skill-tests/outputs/
