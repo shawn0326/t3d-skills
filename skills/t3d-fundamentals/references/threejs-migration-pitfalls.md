@@ -132,7 +132,7 @@ Keep the same two-step mental model here:
 - Put shader-definition fields such as `name`, `defines`, `uniforms`, `vertexShader`, and `fragmentShader` in the constructor object.
 - Set runtime flags after construction.
 
-For the full `ShaderMaterial` construction pattern and broader material rules, read `material-guide.md`.
+For the full `ShaderMaterial` construction pattern and broader material rules, read `material-guide.md`. For built-in shader inputs and minimal t3d-native examples, read `shader-guide.md`.
 
 ### Raw shader code may need explicit attributes and uniforms
 
@@ -181,4 +181,4 @@ t3d will not automatically dispose GPU resources just because JavaScript objects
 - Call `texture.dispose()`
 - Call `renderTarget.dispose()`
 
-For detailed geometry workflow, read `geometry-guide.md`. For detailed material workflow, read `material-guide.md`. For disposal, draw-call, and clustered-lighting guidance, read `performance-guide.md`. For frame-order debugging, read `renderer-flow.md`.
+For detailed geometry workflow, read `geometry-guide.md`. For line- and curve-driven builders, read `lines-curves-guide.md`. For detailed material workflow, read `material-guide.md`. For custom GLSL, read `shader-guide.md`. For instancing and points, read `instancing-points-guide.md`. For disposal, draw-call, and clustered-lighting guidance, read `performance-guide.md`. For light and shadow setup, read `lights-shadows-guide.md`. For frame-order debugging, read `renderer-flow.md`.

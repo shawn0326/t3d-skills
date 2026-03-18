@@ -20,14 +20,18 @@ Keep the first pass small. Prefer core exports from `t3d` before reaching for ad
 ## Read These References
 
 - Treat `SKILL.md` and `references/threejs-migration-pitfalls.md` as the highest-priority guardrails for this skill.
-- Use `references/renderer-flow.md`, `references/geometry-guide.md`, `references/material-guide.md`, `references/loaders-guide.md`, `references/helpers-guide.md`, and `references/performance-guide.md` as the detailed references for explanation, examples, and deeper implementation guidance.
+- Use `references/renderer-flow.md`, `references/geometry-guide.md`, `references/material-guide.md`, `references/shader-guide.md`, `references/lights-shadows-guide.md`, `references/lines-curves-guide.md`, `references/instancing-points-guide.md`, `references/loaders-guide.md`, `references/helpers-guide.md`, and `references/performance-guide.md` as the detailed references for explanation, examples, and deeper implementation guidance.
 - Always read `references/threejs-migration-pitfalls.md` before answering any migration question from three.js to t3d, any bug report that sounds like "this API should exist", or whenever the user shows three.js-shaped assumptions.
 - Read `references/renderer-flow.md` when explaining the frame lifecycle, debugging blank or stale renders, or justifying the required scene update sequence.
 - Read `references/geometry-guide.md` when choosing built-in geometry, explaining geometry attributes, introducing custom geometry structure, or using geometry-related addons and builders.
 - Read `references/material-guide.md` when choosing starter materials, mapping material properties, or explaining `diffuse`, `diffuseMap`, lighting-sensitive materials, and `ShaderMaterial`.
+- Read `references/shader-guide.md` when the user needs custom GLSL, built-in uniforms and attributes, shader chunk usage, or a minimal `ShaderMaterial` example that matches t3d conventions.
+- Read `references/lights-shadows-guide.md` when the user is choosing light types, enabling shadows, tuning shadow quality, or debugging a scene that is too dark or has broken shadows.
+- Read `references/lines-curves-guide.md` when the user needs `TubeBuilder`, `RouteBuilder`, curve paths, Bezier curves, line strips, or path-following geometry.
+- Read `references/instancing-points-guide.md` when the user needs GPU instancing, repeated meshes driven by `instanceMatrix`, point-cloud style rendering, or custom point-based particles.
 - Read `references/loaders-guide.md` when loading glTF, textures, or environment maps, or when wiring Draco / KTX2 support.
 - Read `references/helpers-guide.md` when adding scene-debug helpers such as grids or axes.
-- Read `references/performance-guide.md` when the user asks about memory leaks, disposal, too many draw calls, too many dynamic lights, instancing, batching, or clustered lighting.
+- Read `references/performance-guide.md` when the user asks about memory leaks, disposal, too many draw calls, too many dynamic lights, batching, clustered lighting, or optimization tradeoffs.
 
 ## Follow This Workflow
 
@@ -39,7 +43,7 @@ Keep the first pass small. Prefer core exports from `t3d` before reaching for ad
    - `scene.updateRenderQueue(camera)`
    - `renderer.renderScene(scene, camera, renderTarget)`
 4. If the user is porting from three.js, call out API similarities but do not assume code is drop-in compatible.
-5. If the task moves into advanced loaders, animation systems, post-processing, or shader internals, switch to a more specialized skill. In particular, move to `t3d-effect-composer` when the task becomes about composer-managed post-processing or screen-space effects.
+5. If the task moves into advanced loaders, animation systems, post-processing, or shader internals, switch to the most specific reference or skill. In particular, move to `t3d-effect-composer` when the task becomes about composer-managed post-processing or screen-space effects.
 
 ## Quick Start
 

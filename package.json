@@ -13,7 +13,7 @@
     "test": "node -e \"console.log('No automated tests. Use prompt-driven checks under skill-tests/prompts/.')\""
   },
   "devDependencies": {
-    "t3d": "^0.5.2",
-    "t3d-effect-composer": "^0.4.1"
+    "t3d": "^0.5.3",
+    "t3d-effect-composer": "^0.4.2"
   }
 }

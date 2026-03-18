@@ -2,6 +2,8 @@
 
 Use this reference when the user asks how to choose geometry, create custom geometry, or work with addon geometry and geometry builders.
 
+For the dedicated path- and line-oriented workflow around `CurvePath`, `TubeBuilder`, and `RouteBuilder`, read `lines-curves-guide.md`.
+
 ## Core Mental Model
 
 In t3d, a `Geometry` is assembled from:
@@ -117,6 +119,8 @@ geometry.computeBoundingSphere();
 
 Use this pattern whenever a builder returns geometry data instead of a geometry object.
 
+If the builder is driven by curve frames or path sampling, use `lines-curves-guide.md` as the main reference.
+
 ## Custom Geometry
 
 When the user needs a custom mesh shape, build it the same way the built-in geometry classes do:
@@ -204,7 +208,7 @@ Use it when:
 - the meshes can share one material
 - the user is hitting draw-call limits more than editability limits
 
-For the broader decision of merge vs instancing vs batching, read `performance-guide.md`.
+For the broader decision of merge vs instancing vs batching, read `performance-guide.md`. For path-specific builders and curve math helpers, read `lines-curves-guide.md`.
 
 ## Three.js Migration Notes
 

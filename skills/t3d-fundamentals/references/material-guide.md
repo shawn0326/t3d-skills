@@ -2,6 +2,8 @@
 
 Use this reference when the user asks which material to choose, how core material properties map in t3d, or how to build custom shader materials.
 
+For the deeper custom-GLSL workflow, built-in shader inputs, and mesh-shader examples, read `shader-guide.md`. For instancing and point-rendering implementation details, read `instancing-points-guide.md`.
+
 ## Core Mental Model
 
 Most common mesh materials in t3d inherit from `Material` and share the same baseline property vocabulary.
@@ -112,6 +114,8 @@ Key traits:
 - `sizeAttenuation`
 - draw mode is points
 
+For dynamic point buffers and custom point shaders, use `instancing-points-guide.md` as the main follow-up reference.
+
 ### `LineMaterial`
 
 Use for:
@@ -136,6 +140,13 @@ Use for:
 - cases where built-in materials do not fit
 
 See the dedicated construction pattern below.
+
+Use `shader-guide.md` when the user also needs:
+
+- built-in attribute and uniform names
+- minimal mesh-shader examples
+- chunk and define guidance
+- compile-error troubleshooting
 
 ### `DepthMaterial` and `DistanceMaterial`
 
@@ -236,6 +247,8 @@ This is an advanced workflow compared with ordinary first-scene material selecti
 
 Prefer importing from `InstancedMaterial.js` directly. The older single-class files are deprecated wrappers.
 
+For the geometry-side `instanceMatrix` setup and live update pattern, read `instancing-points-guide.md`.
+
 ### Batched materials
 
 Import from:
@@ -311,6 +324,8 @@ material.side = t3d.DRAW_SIDE.DOUBLE;
 
 Do not teach the constructor as a place to dump every runtime flag.
 
+`shader-guide.md` should be the main home for advanced custom-shader guidance beyond this construction pattern.
+
 ## Material Property Notes
 
 ### Diffuse color and map
@@ -328,6 +343,8 @@ Do not default to `material.color` or `material.map` when teaching core t3d mate
 - `LambertMaterial`, `PhongMaterial`, `PBRMaterial`, and `PBR2Material` are light-sensitive.
 
 If the user says a `PBRMaterial` looks black or flat, check lights and environment before blaming geometry.
+
+For light selection and shadow setup, read `lights-shadows-guide.md`.
 
 ### Resource lifecycle
 

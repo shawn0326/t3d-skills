@@ -64,7 +64,7 @@ If the scene contains many repeated objects, prefer:
 - `InstancedPBRMaterial`
 - `BatchedPBRMaterial`
 
-These are covered in `material-guide.md`, but this file is the place to decide *when* to reach for them.
+These are covered in `material-guide.md`, but this file is the place to decide *when* to reach for them. For the actual `instanceMatrix` setup and point-oriented rendering patterns, read `instancing-points-guide.md`.
 
 ## Many Dynamic Lights
 
@@ -109,4 +109,6 @@ When a t3d scene is slow, inspect in roughly this order:
 
 - Read `geometry-guide.md` for `GeometryUtils.mergeGeometries(...)` and geometry structure details.
 - Read `material-guide.md` for instanced and batched material types.
+- Read `instancing-points-guide.md` for concrete instancing and point-rendering implementation.
+- Read `lights-shadows-guide.md` when the bottleneck is really light and shadow setup, not just raw object count.
 - Read `renderer-flow.md` before blaming performance on the wrong layer when the real issue is an incorrect render path.
